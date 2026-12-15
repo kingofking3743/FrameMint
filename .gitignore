@@ -1,0 +1,9 @@
+.*
+!.gitignore
+__pycache__/
+outputs/
+*.pyc
+*.mp4
+*.onnx
+*.log
+*.wav

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 820" width="880" height="1640">
+<defs>
+<linearGradient id="foil"><stop stop-color="#5a4948"/><stop offset=".06" stop-color="#e2dcd3"/><stop offset=".17" stop-color="#757472"/><stop offset=".26" stop-color="white"/><stop offset=".47" stop-color="#cdc2b4"/><stop offset=".72" stop-color="#f5f4f4"/><stop offset=".92" stop-color="#736768"/><stop offset=".98" stop-color="#fffbee"/><stop offset="1" stop-color="#875943"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#652300" stop-opacity=".52"/><stop offset=".07" stop-color="#862812" stop-opacity=".16"/><stop offset=".2" stop-color="#fff" stop-opacity=".31"/><stop offset=".37" stop-color="#ffedd3" stop-opacity=".03"/><stop offset=".66" stop-color="#933700" stop-opacity="0"/><stop offset=".91" stop-color="#9d2600" stop-opacity=".42"/><stop offset="1" stop-color="#ffc890" stop-opacity=".58"/></linearGradient>
+<linearGradient id="body" x2="0" y2="1"><stop stop-color="#d9571b"/><stop offset=".04" stop-color="#ffb464"/><stop offset=".12" stop-color="#ff762c"/><stop offset=".53" stop-color="#ff5421"/><stop offset=".91" stop-color="#e83a14"/><stop offset="1" stop-color="#903721"/></linearGradient>
+<path id="can" d="M53 48 Q220 32 387 48 C383 75 416 84 416 122 V697 Q416 718 388 749 L380 764 Q220 797 60 764 L52 749 Q24 718 24 697 V122 C24 84 57 75 53 48Z"/>
+<clipPath id="mask"><use href="#can"/></clipPath>
+</defs>
+<rect x="56" y="723" width="328" height="56" rx="22" fill="url(#foil)"/>
+<use href="#can" fill="url(#body)"/>
+<g clip-path="url(#mask)">
+<circle cx="314" cy="503" r="183" fill="#ffb733"/>
+<path d="M-10 480 Q110 420 209 552 T473 510 L476 715 H0" fill="#ff8331"/>
+<path d="M0 490 Q90 620 225 561 T460 553 V752 H0" fill="#ffcf70"/>
+<path d="M0 561 Q199 723 470 561 V750 H0" fill="#ffefd0"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#fff6db" font-weight="bold">
+<text x="220" y="163" font-size="18" letter-spacing="6">SUNNY DAYS</text>
+<text x="210" y="343" font-size="153" letter-spacing="-12" transform="rotate(-10 210 343)" font-style="italic">Melo</text>
+<text x="216" y="405" font-size="23" letter-spacing="5">SPARKLING</text>
+<text x="220" y="670" font-size="24" fill="#c33715" letter-spacing="4">ORANGE</text>
+<text x="220" y="706" font-size="17" fill="#c33715" letter-spacing="2">330 ml</text>
+</g>
+<g stroke="#fff8c4" fill="none" stroke-width="3"><circle cx="110" cy="454" r="9"/><circle cx="357" cy="182" r="14"/><circle cx="333" cy="215" r="6"/><circle cx="101" cy="216" r="5"/><circle cx="292" cy="501" r="16"/><circle cx="320" cy="460" r="7"/></g>
+<use href="#can" fill="url(#shine)"/>
+</g>
+<rect x="43" y="32" width="354" height="22" fill="url(#foil)" rx="10"/><ellipse cx="220" cy="34" rx="172" ry="9" fill="#d9cfc2" stroke="white" stroke-width="3"/>
+</svg>

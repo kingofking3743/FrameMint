@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FrameMint · 商品短片工作室</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+<symbol id="film" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="m10 9 5 3.5-5 3.5z"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M4 15v3a3 3 0 003 3h10a3 3 0 003-3v-3M12 3v13M6 9l6-6 6 6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 4q0 8-8 9 8 1 8 9 1-8 8-9-7-1-8-9ZM19 1v7m-3.5-3.5h7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M4 16v2a3 3 0 003 3h10a3 3 0 003-3v-2M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+</svg>
+<header><nav><strong><i><svg viewBox="0 0 32 32"><path d="M8 5q0-3 3-1l17 10q3 2 0 4L11 28q-3 2-3-1z" fill="white"/><path d="M4 11v10" stroke="white" stroke-width="3" stroke-linecap="round"/></svg></i>FrameMint</strong>
+<span class="divider"></span><span>商品短片工作室</span>
+<small id="local"><svg><use href="#lock"/></svg>本机处理 · 图片不外传</small></nav></header>
+<main>
+<section class="settings">
+<div class="intro"><h1>把产品图变成广告短片</h1><p>上传即生成，自动完成抠图、运镜、字幕和配乐。</p></div>
+<div class="label">产品图片 <button class="link" id="demo">试用示例图 ↗</button></div>
+<input type="file" accept="image/png,image/jpeg,image/webp" id="files" multiple hidden>
+<button id="drop"><span class="cloud"><svg><use href="#upload"/></svg></span><b>点击上传<span> 或拖入产品图</span></b><small>JPG、PNG、WebP · 1–4 张 · 每张最多 12 MB</small></button>
+<div id="strip" hidden></div>
+<div class="label">画面风格</div>
+<div class="styles choices" data-field="style">
+<button data-v="mist" class="active"><i></i>清透白</button>
+<button data-v="night"><i></i>深空蓝</button>
+<button data-v="peach"><i></i>暖阳橙</button></div>
+<div class="pair">
+<div><div class="label">视频比例</div><div class="choices seg" data-field="ratio">
+<button data-v="9:16" class="active">9:16</button><button data-v="1:1">1:1</button><button data-v="16:9">16:9</button></div></div>
+<div><div class="label">时长</div><div class="choices seg" data-field="duration"><button data-v="10">10 秒</button><button data-v="15" class="active">15 秒</button><button data-v="20">20 秒</button></div></div>
+</div>
+<details><summary>自定义文案 <small>选填</small></summary>
+<label>商品名<input id="name" maxlength="18" placeholder="例如　香橙气泡水"></label><label>主打卖点<input id="tagline" maxlength="22" placeholder="例如　一口清爽，满是橙香"></label><label>结尾按钮<input id="cta" maxlength="8" placeholder="即刻探索"></label></details>
+<div class="tools"><label><input type="checkbox" id="cutout" checked>AI 抠图</label><label><input type="checkbox" id="music" checked>背景音乐</label></div>
+<button class="primary" id="make"><svg><use href="#spark"/></svg><span>上传图片并生成</span></button>
+<div id="message" role="status"></div>
+</section>
+<section class="preview"><div class="bar"><b><svg><use href="#film"/></svg>成片预览</b><span id="spec">720 × 1280　·　15 秒</span></div>
+<div id="stage"><div class="poster" id="poster">
+<div class="posterText"><small>01　 /　 THE EDIT</small><strong>橙意满满</strong><span>一口清爽，满是橙香</span></div>
+<div class="ring"></div><div class="disc"></div><img src="/sample.svg" id="can" alt="橙味气泡水示例">
+</div>
+<span id="tag">示例画面</span>
+<video id="movie" playsinline controls loop hidden></video>
+<div id="busy" hidden><img id="thumb" alt=""><b id="progress">正在生成</b><progress value="1" max="100"></progress><button id="cancel">停止生成</button></div>
+</div>
+<div class="bar bottom"><small id="result">MP4　·　24 fps　·　无水印</small><a id="download" aria-disabled="true"><svg><use href="#down"/></svg>下载视频</a></div>
+</section>
+</main>
+</body></html>
